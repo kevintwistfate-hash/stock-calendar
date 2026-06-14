@@ -1,0 +1,32 @@
+/* 全局样式 / 响应式断点 */
+
+/* 自定义滚动条（Webkit） */
+.thin-scrollbar::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.18);
+  border-radius: 2px;
+}
+.thin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* 触摸滚动 */
+.touch-scroll {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* 移动端弹窗宽度 */
+@media (max-width: 768px) {
+  .el-dialog {
+    width: 92vw !important;
+    max-width: 480px;
+    margin-top: 6vh !important;
+  }
+  .el-message-box {
+    width: 86vw !important;
+    max-width: 420px;
+  }
+}
